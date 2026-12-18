@@ -17,3 +17,6 @@ pypdf
 python-dotenv
 pymupdf
 pandas>=2.3.0,<3
+unstructured[md]>=0.27.39
+jq>=1.13.0
+pytesseract>=0.3.13
